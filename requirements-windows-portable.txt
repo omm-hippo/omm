@@ -13,7 +13,7 @@ click==8.5.1
 colorama==0.4.6
 cryptography==50.0.1
 filelock==4.2.1
-tomlkit==0.15.2
+tomlkit==0.15.3
 pypdf==6.21.4
 idna==3.20
 markdown-it-py==4.3.0
