@@ -56,7 +56,7 @@
     "name": "ornith-ai-ornith-1.5-9b-gguf",
     "repo_id": "ornith-ai/Ornith-1.5-9B-GGUF",
     "filename": "Ornith-1.5-9B-Q4_K_M.gguf",
-    "description": "5,129,661 downloads on HuggingFace",
+    "description": "4,977,204 downloads on HuggingFace",
     "provider": "huggingface",
     "pipeline_tag": "text-generation",
     "tags": [
@@ -73,7 +73,7 @@
     "name": "ornith-ai-ornith-1.5-35b-a3b-gguf",
     "repo_id": "ornith-ai/Ornith-1.5-35B-A3B-GGUF",
     "filename": "Ornith-1.5-35B-Q4_K_M.gguf",
-    "description": "3,793,419 downloads on HuggingFace",
+    "description": "3,758,785 downloads on HuggingFace",
     "provider": "huggingface",
     "pipeline_tag": "text-generation",
     "tags": [
@@ -87,10 +87,37 @@
     ]
   },
   {
+    "name": "jonathancoletti-qwen3.8-27b-uncensored-gguf",
+    "repo_id": "JonathanColetti/Qwen3.8-27B-Uncensored-GGUF",
+    "filename": "Qwen3.8-27B-Uncensored-Q4_K_M.gguf",
+    "description": "1,837,632 downloads on HuggingFace",
+    "provider": "huggingface",
+    "pipeline_tag": "text-generation",
+    "tags": [
+      "llama.cpp",
+      "gguf",
+      "uncensored",
+      "qwen3.8",
+      "mtp",
+      "speculative-decoding",
+      "imatrix",
+      "quantized",
+      "text-generation",
+      "en",
+      "zh",
+      "base_model:Qwen/Qwen3.8-27B",
+      "base_model:quantized:Qwen/Qwen3.8-27B",
+      "license:apache-2.0",
+      "endpoints_compatible",
+      "region:us",
+      "conversational"
+    ]
+  },
+  {
     "name": "farbodtavakkoli-otel-2.0-decision-26b-a4b-4bit",
     "repo_id": "farbodtavakkoli/OTel-2.0-Decision-26B-A4B-4bit",
     "filename": "gguf/OTel-2.0-Decision-26B-A4B-Q4_K_M.gguf",
-    "description": "2,319,940 downloads on HuggingFace",
+    "description": "1,799,862 downloads on HuggingFace",
     "provider": "huggingface",
     "pipeline_tag": "text-generation",
     "tags": [
@@ -129,37 +156,10 @@
     ]
   },
   {
-    "name": "jonathancoletti-qwen3.8-27b-uncensored-gguf",
-    "repo_id": "JonathanColetti/Qwen3.8-27B-Uncensored-GGUF",
-    "filename": "Qwen3.8-27B-Uncensored-Q4_K_M.gguf",
-    "description": "1,984,739 downloads on HuggingFace",
-    "provider": "huggingface",
-    "pipeline_tag": "text-generation",
-    "tags": [
-      "llama.cpp",
-      "gguf",
-      "uncensored",
-      "qwen3.8",
-      "mtp",
-      "speculative-decoding",
-      "imatrix",
-      "quantized",
-      "text-generation",
-      "en",
-      "zh",
-      "base_model:Qwen/Qwen3.8-27B",
-      "base_model:quantized:Qwen/Qwen3.8-27B",
-      "license:apache-2.0",
-      "endpoints_compatible",
-      "region:us",
-      "conversational"
-    ]
-  },
-  {
     "name": "ornith-ai-ornith-1.0-9b-gguf",
     "repo_id": "ornith-ai/Ornith-1.0-9B-GGUF",
     "filename": "ornith-1.0-9b-Q4_K_M.gguf",
-    "description": "1,875,519 downloads on HuggingFace",
+    "description": "1,798,975 downloads on HuggingFace",
     "provider": "huggingface",
     "pipeline_tag": "text-generation",
     "tags": [
@@ -176,7 +176,7 @@
     "name": "ukisai-swift-1.5-qwen3.8-27b-gsq-rco-gguf",
     "repo_id": "ukisai/Swift-1.5-Qwen3.8-27B-GSQ-RCO-GGUF",
     "filename": "Swift-1.5-Qwen3.8-27B-GSQ-RCO-IQ2_S-mtp.gguf",
-    "description": "1,695,148 downloads on HuggingFace",
+    "description": "1,730,502 downloads on HuggingFace",
     "provider": "huggingface",
     "pipeline_tag": "text-generation",
     "tags": [
@@ -205,7 +205,7 @@
     "name": "0bserverx-qwen3.8-27b-heretic-abliterated-uncensored-gguf",
     "repo_id": "0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
     "filename": "Qwen3.8-27B-Heretic-Q4_K_M.gguf",
-    "description": "1,323,097 downloads on HuggingFace",
+    "description": "1,369,609 downloads on HuggingFace",
     "provider": "huggingface",
     "pipeline_tag": "text-generation",
     "tags": [
@@ -232,7 +232,7 @@
     "name": "prism-ml-ternary-bonsai-2-27b-gguf",
     "repo_id": "prism-ml/Ternary-Bonsai-2-27B-gguf",
     "filename": "Ternary-Bonsai-2-27B-F16.gguf",
-    "description": "1,242,890 downloads on HuggingFace",
+    "description": "1,243,522 downloads on HuggingFace",
     "provider": "huggingface",
     "pipeline_tag": "text-generation",
     "tags": [
@@ -257,10 +257,90 @@
     ]
   },
   {
+    "name": "unsloth-qwen3-coder-30b-a3b-instruct-gguf",
+    "repo_id": "unsloth/Qwen3-Coder-30B-A3B-Instruct-GGUF",
+    "filename": "Qwen3-Coder-30B-A3B-Instruct-Q4_K_M.gguf",
+    "description": "1,225,804 downloads on HuggingFace",
+    "provider": "huggingface",
+    "pipeline_tag": "text-generation",
+    "tags": [
+      "transformers",
+      "gguf",
+      "unsloth",
+      "qwen3",
+      "qwen",
+      "text-generation",
+      "arxiv:2505.09388",
+      "base_model:Qwen/Qwen3-Coder-30B-A3B-Instruct",
+      "base_model:quantized:Qwen/Qwen3-Coder-30B-A3B-Instruct",
+      "license:apache-2.0",
+      "endpoints_compatible",
+      "region:us",
+      "imatrix",
+      "conversational"
+    ]
+  },
+  {
+    "name": "atomicchat-lfm2.5-24b-a2b-uncensored-gguf",
+    "repo_id": "AtomicChat/LFM2.5-24B-A2B-Uncensored-GGUF",
+    "filename": "LFM2.5-24B-A2B-Uncensored-AD-Q4_K_M.gguf",
+    "description": "1,206,728 downloads on HuggingFace",
+    "provider": "huggingface",
+    "pipeline_tag": "text-generation",
+    "tags": [
+      "gguf",
+      "atomic-chat",
+      "liquid",
+      "lfm2.5",
+      "lfm2moe",
+      "moe",
+      "imatrix",
+      "llama.cpp",
+      "lora",
+      "abliteration",
+      "refusal-direction",
+      "text-generation",
+      "en",
+      "ar",
+      "zh",
+      "fr",
+      "de",
+      "ja",
+      "ko",
+      "es",
+      "pt",
+      "it",
+      "base_model:LiquidAI/LFM2.5-24B-A2B",
+      "base_model:finetune:LiquidAI/LFM2.5-24B-A2B",
+      "license:other",
+      "endpoints_compatible",
+      "region:us",
+      "conversational"
+    ]
+  },
+  {
+    "name": "ornith-ai-ornith-1.5-397b-gguf",
+    "repo_id": "ornith-ai/Ornith-1.5-397B-GGUF",
+    "filename": "Ornith-1.5-397B-Q4_K_M.gguf",
+    "description": "1,150,057 downloads on HuggingFace",
+    "provider": "huggingface",
+    "pipeline_tag": "text-generation",
+    "tags": [
+      "transformers",
+      "gguf",
+      "text-generation",
+      "license:mit",
+      "endpoints_compatible",
+      "region:us",
+      "imatrix",
+      "conversational"
+    ]
+  },
+  {
     "name": "davidau-lfm2.5-24b-a2b-turbo-brilliance-50x-neo-max-imatrix-gguf",
     "repo_id": "DavidAU/LFM2.5-24B-A2B-Turbo-Brilliance-50X-NEO-MAX-Imatrix-GGUF",
     "filename": "LFM2.5-24B-A2B-TBrill-MAX-NEO-Q6_K.gguf",
-    "description": "1,208,317 downloads on HuggingFace",
+    "description": "1,122,041 downloads on HuggingFace",
     "provider": "huggingface",
     "pipeline_tag": "text-generation",
     "tags": [
@@ -309,83 +389,10 @@
     ]
   },
   {
-    "name": "atomicchat-lfm2.5-24b-a2b-uncensored-gguf",
-    "repo_id": "AtomicChat/LFM2.5-24B-A2B-Uncensored-GGUF",
-    "filename": "LFM2.5-24B-A2B-Uncensored-AD-Q4_K_M.gguf",
-    "description": "1,184,162 downloads on HuggingFace",
-    "provider": "huggingface",
-    "pipeline_tag": "text-generation",
-    "tags": [
-      "gguf",
-      "atomic-chat",
-      "liquid",
-      "lfm2.5",
-      "lfm2moe",
-      "moe",
-      "imatrix",
-      "llama.cpp",
-      "lora",
-      "abliteration",
-      "refusal-direction",
-      "text-generation",
-      "en",
-      "ar",
-      "zh",
-      "fr",
-      "de",
-      "ja",
-      "ko",
-      "es",
-      "pt",
-      "it",
-      "base_model:LiquidAI/LFM2.5-24B-A2B",
-      "base_model:finetune:LiquidAI/LFM2.5-24B-A2B",
-      "license:other",
-      "endpoints_compatible",
-      "region:us",
-      "conversational"
-    ]
-  },
-  {
-    "name": "ornith-ai-ornith-1.5-397b-gguf",
-    "repo_id": "ornith-ai/Ornith-1.5-397B-GGUF",
-    "filename": "Ornith-1.5-397B-Q4_K_M.gguf",
-    "description": "1,170,269 downloads on HuggingFace",
-    "provider": "huggingface",
-    "pipeline_tag": "text-generation",
-    "tags": [
-      "transformers",
-      "gguf",
-      "text-generation",
-      "license:mit",
-      "endpoints_compatible",
-      "region:us",
-      "imatrix",
-      "conversational"
-    ]
-  },
-  {
-    "name": "ornith-ai-ornith-1.0-35b-gguf",
-    "repo_id": "ornith-ai/Ornith-1.0-35B-GGUF",
-    "filename": "ornith-1.0-35b-Q4_K_M.gguf",
-    "description": "1,141,460 downloads on HuggingFace",
-    "provider": "huggingface",
-    "pipeline_tag": "text-generation",
-    "tags": [
-      "transformers",
-      "gguf",
-      "text-generation",
-      "license:mit",
-      "endpoints_compatible",
-      "region:us",
-      "conversational"
-    ]
-  },
-  {
     "name": "unsloth-ornith-1.5-122b-gguf",
     "repo_id": "unsloth/Ornith-1.5-122B-GGUF",
     "filename": "Ornith-1.5-122B-UD-IQ1_M.gguf",
-    "description": "1,110,625 downloads on HuggingFace",
+    "description": "1,120,252 downloads on HuggingFace",
     "provider": "huggingface",
     "pipeline_tag": "text-generation",
     "tags": [
@@ -403,10 +410,108 @@
     ]
   },
   {
+    "name": "ornith-ai-ornith-1.0-35b-gguf",
+    "repo_id": "ornith-ai/Ornith-1.0-35B-GGUF",
+    "filename": "ornith-1.0-35b-Q4_K_M.gguf",
+    "description": "1,096,152 downloads on HuggingFace",
+    "provider": "huggingface",
+    "pipeline_tag": "text-generation",
+    "tags": [
+      "transformers",
+      "gguf",
+      "text-generation",
+      "license:mit",
+      "endpoints_compatible",
+      "region:us",
+      "conversational"
+    ]
+  },
+  {
+    "name": "peculiar-ragdoll-sharp-spark-x2.5-4b-gguf",
+    "repo_id": "peculiar-ragdoll/Sharp-Spark-X2.5-4B-GGUF",
+    "filename": "Sharp-Spark-X2.5-4B-Q4_K_XL.gguf",
+    "description": "976,036 downloads on HuggingFace",
+    "provider": "huggingface",
+    "pipeline_tag": "text-generation",
+    "tags": [
+      "gguf",
+      "llama.cpp",
+      "imatrix",
+      "spark2_5",
+      "long-context",
+      "coding",
+      "sharp-template",
+      "token-efficient",
+      "efficient-thinking",
+      "text-generation",
+      "conversational",
+      "base_model:XHToken/Spark-X2.5-4B",
+      "base_model:quantized:XHToken/Spark-X2.5-4B",
+      "license:apache-2.0",
+      "endpoints_compatible",
+      "region:us"
+    ]
+  },
+  {
+    "name": "xhtoken-spark-x2.6-4b-gguf",
+    "repo_id": "XHToken/Spark-X2.6-4B-GGUF",
+    "filename": "Spark-X2.6-4B-Q4_K_M.gguf",
+    "description": "966,709 downloads on HuggingFace",
+    "provider": "huggingface",
+    "pipeline_tag": "text-generation",
+    "tags": [
+      "transformers",
+      "gguf",
+      "llm",
+      "sparkx2_5",
+      "text-generation",
+      "en",
+      "zh",
+      "base_model:XHToken/Spark-X2.6-4B",
+      "base_model:quantized:XHToken/Spark-X2.6-4B",
+      "license:apache-2.0",
+      "endpoints_compatible",
+      "region:us",
+      "conversational"
+    ]
+  },
+  {
+    "name": "prism-ml-ternary-bonsai-2.5-27b-gguf",
+    "repo_id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+    "filename": "Ternary-Bonsai-2.5-27B-PQ2_0-mtp.gguf",
+    "description": "962,541 downloads on HuggingFace",
+    "provider": "huggingface",
+    "pipeline_tag": "text-generation",
+    "tags": [
+      "llama.cpp",
+      "gguf",
+      "ternary",
+      "2-bit",
+      "llama-cpp",
+      "cuda",
+      "metal",
+      "on-device",
+      "hybrid-attention",
+      "agentic",
+      "tool-calling",
+      "speculative-decoding",
+      "mtp",
+      "prismml",
+      "bonsai",
+      "text-generation",
+      "base_model:Qwen/Qwen3.8-27B",
+      "base_model:quantized:Qwen/Qwen3.8-27B",
+      "license:apache-2.0",
+      "endpoints_compatible",
+      "region:us",
+      "conversational"
+    ]
+  },
+  {
     "name": "empero-ai-qwen3.8-35b-a3b-distill-gguf",
     "repo_id": "empero-ai/Qwen3.8-35B-A3B-Distill-GGUF",
     "filename": "Qwen3.8-35B-A3B-Q4_K_M.gguf",
-    "description": "1,080,056 downloads on HuggingFace",
+    "description": "945,180 downloads on HuggingFace",
     "provider": "huggingface",
     "pipeline_tag": "text-generation",
     "tags": [
@@ -431,96 +536,10 @@
     ]
   },
   {
-    "name": "xhtoken-spark-x2.6-4b-gguf",
-    "repo_id": "XHToken/Spark-X2.6-4B-GGUF",
-    "filename": "Spark-X2.6-4B-Q4_K_M.gguf",
-    "description": "979,479 downloads on HuggingFace",
-    "provider": "huggingface",
-    "pipeline_tag": "text-generation",
-    "tags": [
-      "transformers",
-      "gguf",
-      "llm",
-      "sparkx2_5",
-      "text-generation",
-      "en",
-      "zh",
-      "base_model:XHToken/Spark-X2.6-4B",
-      "base_model:quantized:XHToken/Spark-X2.6-4B",
-      "license:apache-2.0",
-      "endpoints_compatible",
-      "region:us",
-      "conversational"
-    ]
-  },
-  {
-    "name": "ornith-ai-ornith-1.5-122b-gguf",
-    "repo_id": "ornith-ai/Ornith-1.5-122B-GGUF",
-    "filename": "Ornith-1.5-122B-Q4_K_M.gguf",
-    "description": "973,670 downloads on HuggingFace",
-    "provider": "huggingface",
-    "pipeline_tag": "text-generation",
-    "tags": [
-      "transformers",
-      "gguf",
-      "text-generation",
-      "license:mit",
-      "endpoints_compatible",
-      "region:us",
-      "conversational"
-    ]
-  },
-  {
-    "name": "peculiar-ragdoll-sharp-spark-x2.5-4b-gguf",
-    "repo_id": "peculiar-ragdoll/Sharp-Spark-X2.5-4B-GGUF",
-    "filename": "Sharp-Spark-X2.5-4B-Q4_K_XL.gguf",
-    "description": "956,869 downloads on HuggingFace",
-    "provider": "huggingface",
-    "pipeline_tag": "text-generation",
-    "tags": [
-      "gguf",
-      "llama.cpp",
-      "imatrix",
-      "spark2_5",
-      "long-context",
-      "coding",
-      "sharp-template",
-      "token-efficient",
-      "efficient-thinking",
-      "text-generation",
-      "conversational",
-      "base_model:XHToken/Spark-X2.5-4B",
-      "base_model:quantized:XHToken/Spark-X2.5-4B",
-      "license:apache-2.0",
-      "endpoints_compatible",
-      "region:us"
-    ]
-  },
-  {
-    "name": "qwen-qwen3-8b-gguf",
-    "repo_id": "Qwen/Qwen3-8B-GGUF",
-    "filename": "Qwen3-8B-Q4_K_M.gguf",
-    "description": "865,631 downloads on HuggingFace",
-    "provider": "huggingface",
-    "pipeline_tag": "text-generation",
-    "tags": [
-      "gguf",
-      "text-generation",
-      "arxiv:2309.00071",
-      "arxiv:2505.09388",
-      "base_model:Qwen/Qwen3-8B",
-      "base_model:quantized:Qwen/Qwen3-8B",
-      "license:apache-2.0",
-      "endpoints_compatible",
-      "region:us",
-      "conversational"
-    ]
-  },
-  {
     "name": "qwen-qwen3-4b-gguf",
     "repo_id": "Qwen/Qwen3-4B-GGUF",
     "filename": "Qwen3-4B-Q4_K_M.gguf",
-    "description": "843,150 downloads on HuggingFace",
+    "description": "919,686 downloads on HuggingFace",
     "provider": "huggingface",
     "pipeline_tag": "text-generation",
     "tags": [
@@ -540,7 +559,7 @@
     "name": "qwen-qwen2.5-1.5b-instruct-gguf",
     "repo_id": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
     "filename": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
-    "description": "821,465 downloads on HuggingFace",
+    "description": "908,949 downloads on HuggingFace",
     "provider": "huggingface",
     "pipeline_tag": "text-generation",
     "tags": [
@@ -558,10 +577,47 @@
     ]
   },
   {
+    "name": "qwen-qwen3-8b-gguf",
+    "repo_id": "Qwen/Qwen3-8B-GGUF",
+    "filename": "Qwen3-8B-Q4_K_M.gguf",
+    "description": "880,452 downloads on HuggingFace",
+    "provider": "huggingface",
+    "pipeline_tag": "text-generation",
+    "tags": [
+      "gguf",
+      "text-generation",
+      "arxiv:2309.00071",
+      "arxiv:2505.09388",
+      "base_model:Qwen/Qwen3-8B",
+      "base_model:quantized:Qwen/Qwen3-8B",
+      "license:apache-2.0",
+      "endpoints_compatible",
+      "region:us",
+      "conversational"
+    ]
+  },
+  {
+    "name": "ornith-ai-ornith-1.5-122b-gguf",
+    "repo_id": "ornith-ai/Ornith-1.5-122B-GGUF",
+    "filename": "Ornith-1.5-122B-Q4_K_M.gguf",
+    "description": "856,138 downloads on HuggingFace",
+    "provider": "huggingface",
+    "pipeline_tag": "text-generation",
+    "tags": [
+      "transformers",
+      "gguf",
+      "text-generation",
+      "license:mit",
+      "endpoints_compatible",
+      "region:us",
+      "conversational"
+    ]
+  },
+  {
     "name": "openbmb-minicpm5-2b-gguf",
     "repo_id": "openbmb/MiniCPM5-2B-GGUF",
     "filename": "MiniCPM5-2B-Q4_K_M.gguf",
-    "description": "765,152 downloads on HuggingFace",
+    "description": "776,836 downloads on HuggingFace",
     "provider": "huggingface",
     "pipeline_tag": "text-generation",
     "tags": [
@@ -594,10 +650,38 @@
     ]
   },
   {
+    "name": "obliteratus-qwen3.8-27b-obliterated",
+    "repo_id": "OBLITERATUS/Qwen3.8-27B-OBLITERATED",
+    "filename": "Qwen3.8-27B-OBLITERATED-Q4_K_M.gguf",
+    "description": "716,352 downloads on HuggingFace",
+    "provider": "huggingface",
+    "pipeline_tag": "text-generation",
+    "tags": [
+      "mlx",
+      "safetensors",
+      "gguf",
+      "qwen3_5",
+      "abliterated",
+      "uncensored",
+      "obliteratus",
+      "qwen3",
+      "qwen3.8",
+      "red-team",
+      "ai-safety-research",
+      "text-generation",
+      "conversational",
+      "base_model:Qwen/Qwen3.8-27B",
+      "base_model:quantized:Qwen/Qwen3.8-27B",
+      "license:apache-2.0",
+      "endpoints_compatible",
+      "region:us"
+    ]
+  },
+  {
     "name": "unsloth-lfm2.5-24b-a2b-gguf",
     "repo_id": "unsloth/LFM2.5-24B-A2B-GGUF",
     "filename": "BF16/LFM2.5-24B-A2B-BF16.gguf",
-    "description": "686,373 downloads on HuggingFace",
+    "description": "700,115 downloads on HuggingFace",
     "provider": "huggingface",
     "pipeline_tag": "text-generation",
     "tags": [
@@ -635,38 +719,10 @@
     ]
   },
   {
-    "name": "obliteratus-qwen3.8-27b-obliterated",
-    "repo_id": "OBLITERATUS/Qwen3.8-27B-OBLITERATED",
-    "filename": "Qwen3.8-27B-OBLITERATED-Q4_K_M.gguf",
-    "description": "682,276 downloads on HuggingFace",
-    "provider": "huggingface",
-    "pipeline_tag": "text-generation",
-    "tags": [
-      "mlx",
-      "safetensors",
-      "gguf",
-      "qwen3_5",
-      "abliterated",
-      "uncensored",
-      "obliteratus",
-      "qwen3",
-      "qwen3.8",
-      "red-team",
-      "ai-safety-research",
-      "text-generation",
-      "conversational",
-      "base_model:Qwen/Qwen3.8-27B",
-      "base_model:quantized:Qwen/Qwen3.8-27B",
-      "license:apache-2.0",
-      "endpoints_compatible",
-      "region:us"
-    ]
-  },
-  {
     "name": "unsloth/Qwen3.8-27B-GGUF",
     "repo_id": "unsloth/Qwen3.8-27B-GGUF",
     "filename": "Qwen3.8-27B-UD-Q4_K_M.gguf",
-    "description": "752,211 downloads on ModelScope",
+    "description": "781,212 downloads on ModelScope",
     "provider": "modelscope",
     "tags": [
       "license:apache-2.0",
@@ -682,7 +738,7 @@
     "name": "unsloth/Qwen3.8-Flash-Next-GGUF",
     "repo_id": "unsloth/Qwen3.8-Flash-Next-GGUF",
     "filename": "MTP/mtp-Qwen3.8-Flash-Next-Q4_K_M.gguf",
-    "description": "1,496,023 downloads on ModelScope",
+    "description": "1,537,763 downloads on ModelScope",
     "provider": "modelscope",
     "tags": [
       "license:other",
@@ -695,28 +751,10 @@
     ]
   },
   {
-    "name": "unsloth/Inkling-2-Mini-GGUF",
-    "repo_id": "unsloth/Inkling-2-Mini-GGUF",
-    "filename": "Inkling-2-Mini-UD-Q4_K_M.gguf",
-    "description": "69,893 downloads on ModelScope",
-    "provider": "modelscope",
-    "tags": [
-      "license:apache-2.0",
-      "library:gguf",
-      "library:pytorch",
-      "task:image-text-to-text",
-      "custom_tag:conversational",
-      "custom_tag:image-text-to-text",
-      "custom_tag:moe",
-      "custom_tag:unsloth",
-      "custom_tag:gguf"
-    ]
-  },
-  {
     "name": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
     "repo_id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
     "filename": "Ternary-Bonsai-2.5-27B-PQ2_0-mtp.gguf",
-    "description": "8,707 downloads on ModelScope",
+    "description": "15,418 downloads on ModelScope",
     "provider": "modelscope",
     "tags": [
       "license:apache-2.0",
@@ -741,34 +779,67 @@
     ]
   },
   {
-    "name": "prism-ml/Ternary-Bonsai-2-27B-gguf",
-    "repo_id": "prism-ml/Ternary-Bonsai-2-27B-gguf",
-    "filename": "Ternary-Bonsai-2-27B-F16.gguf",
-    "description": "58,182 downloads on ModelScope",
+    "name": "OpenBMB/MiniCPM5-15B-A2.5B-GGUF",
+    "repo_id": "OpenBMB/MiniCPM5-15B-A2.5B-GGUF",
+    "filename": "MiniCPM5-15B-A2.5B-Q4_K_M.gguf",
+    "description": "592 downloads on ModelScope",
+    "provider": "modelscope",
+    "tags": [
+      "license:apache-2.0",
+      "library:transformer",
+      "library:gguf",
+      "task:text-generation",
+      "custom_tag:minicpm",
+      "custom_tag:minicpm5",
+      "custom_tag:moe",
+      "custom_tag:text-generation",
+      "custom_tag:long-context",
+      "custom_tag:tool-calling",
+      "custom_tag:on-device",
+      "custom_tag:edge-ai",
+      "custom_tag:gguf",
+      "deploy:swingdeploy"
+    ]
+  },
+  {
+    "name": "unsloth/Inkling-2-Mini-GGUF",
+    "repo_id": "unsloth/Inkling-2-Mini-GGUF",
+    "filename": "Inkling-2-Mini-UD-Q4_K_M.gguf",
+    "description": "84,587 downloads on ModelScope",
     "provider": "modelscope",
     "tags": [
       "license:apache-2.0",
       "library:gguf",
       "library:pytorch",
-      "task:text-generation",
-      "custom_tag:ternary",
-      "custom_tag:2-bit",
-      "custom_tag:gguf",
-      "custom_tag:llama-cpp",
-      "custom_tag:cuda",
-      "custom_tag:metal",
-      "custom_tag:on-device",
-      "custom_tag:hybrid-attention",
-      "custom_tag:prismml",
-      "custom_tag:bonsai",
-      "deploy:swingdeploy"
+      "task:image-text-to-text",
+      "custom_tag:conversational",
+      "custom_tag:image-text-to-text",
+      "custom_tag:moe",
+      "custom_tag:unsloth",
+      "custom_tag:gguf"
+    ]
+  },
+  {
+    "name": "unsloth/Qwen4-35B-A3B-GGUF",
+    "repo_id": "unsloth/Qwen4-35B-A3B-GGUF",
+    "filename": "MTP/mtp-Qwen4-35B-A3B-Q8_0.gguf",
+    "description": "1,301 downloads on ModelScope",
+    "provider": "modelscope",
+    "tags": [
+      "license:apache-2.0",
+      "library:gguf",
+      "library:pytorch",
+      "task:image-text-to-text",
+      "custom_tag:unsloth",
+      "custom_tag:qwen",
+      "custom_tag:gguf"
     ]
   },
   {
     "name": "Jackrong/DeepSeek-V4-Pro-Qwen3.5-9B-MTP-GGUF",
     "repo_id": "Jackrong/DeepSeek-V4-Pro-Qwen3.5-9B-MTP-GGUF",
     "filename": "DeepSeek-V4-Pro-Qwen3.5-9B-MTP-Q4_K_M.gguf",
-    "description": "15,674 downloads on ModelScope",
+    "description": "16,330 downloads on ModelScope",
     "provider": "modelscope",
     "tags": [
       "license:apache-2.0",
@@ -795,55 +866,10 @@
     ]
   },
   {
-    "name": "Tencent-Hunyuan/Hy-MT3-30B-A3B-GGUF",
-    "repo_id": "Tencent-Hunyuan/Hy-MT3-30B-A3B-GGUF",
-    "filename": "Hy-MT3-30B-A3B-Q4_K_M.gguf",
-    "description": "21,221 downloads on ModelScope",
-    "provider": "modelscope",
-    "tags": [
-      "license:Apache License 2.0",
-      "library:pytorch",
-      "library:transformer",
-      "library:gguf",
-      "task:translation",
-      "custom_tag:gguf"
-    ]
-  },
-  {
-    "name": "unsloth/Qwen3.5-9B-GGUF",
-    "repo_id": "unsloth/Qwen3.5-9B-GGUF",
-    "filename": "Qwen3.5-9B-Q4_K_M.gguf",
-    "description": "283,157 downloads on ModelScope",
-    "provider": "modelscope",
-    "tags": [
-      "license:apache-2.0",
-      "library:gguf",
-      "library:pytorch",
-      "task:image-text-to-text",
-      "custom_tag:unsloth",
-      "custom_tag:gguf"
-    ]
-  },
-  {
-    "name": "unsloth/Qwen3.5-4B-GGUF",
-    "repo_id": "unsloth/Qwen3.5-4B-GGUF",
-    "filename": "Qwen3.5-4B-Q4_K_M.gguf",
-    "description": "120,656 downloads on ModelScope",
-    "provider": "modelscope",
-    "tags": [
-      "license:apache-2.0",
-      "library:gguf",
-      "library:pytorch",
-      "task:image-text-to-text",
-      "custom_tag:unsloth",
-      "custom_tag:gguf"
-    ]
-  },
-  {
     "name": "ISTA-DASLab/DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF",
     "repo_id": "ISTA-DASLab/DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF",
     "filename": "DeepSeek-V4.1-Flash-Engram-IQ4_NL.gguf",
-    "description": "127,557 downloads on ModelScope",
+    "description": "130,434 downloads on ModelScope",
     "provider": "modelscope",
     "tags": [
       "license:mit",
@@ -862,41 +888,49 @@
     ]
   },
   {
-    "name": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-    "repo_id": "Qwen/Qwen2.5-7B-Instruct-GGUF",
-    "filename": "qwen2.5-7b-instruct-q2_k.gguf",
-    "description": "363,067 downloads on ModelScope",
+    "name": "prism-ml/Ternary-Bonsai-2-27B-gguf",
+    "repo_id": "prism-ml/Ternary-Bonsai-2-27B-gguf",
+    "filename": "Ternary-Bonsai-2-27B-F16.gguf",
+    "description": "60,476 downloads on ModelScope",
     "provider": "modelscope",
     "tags": [
       "license:apache-2.0",
       "library:gguf",
+      "library:pytorch",
       "task:text-generation",
-      "custom_tag:chat",
+      "custom_tag:ternary",
+      "custom_tag:2-bit",
       "custom_tag:gguf",
+      "custom_tag:llama-cpp",
+      "custom_tag:cuda",
+      "custom_tag:metal",
+      "custom_tag:on-device",
+      "custom_tag:hybrid-attention",
+      "custom_tag:prismml",
+      "custom_tag:bonsai",
       "deploy:swingdeploy"
     ]
   },
   {
-    "name": "unsloth/DeepSeek-V4.1-Flash-1017-GGUF",
-    "repo_id": "unsloth/DeepSeek-V4.1-Flash-1017-GGUF",
-    "filename": "dspark-DeepSeek-V4.1-Flash-1017-Q8_0.gguf",
-    "description": "133,311 downloads on ModelScope",
+    "name": "Tencent-Hunyuan/Hy-MT3-30B-A3B-GGUF",
+    "repo_id": "Tencent-Hunyuan/Hy-MT3-30B-A3B-GGUF",
+    "filename": "Hy-MT3-30B-A3B-Q4_K_M.gguf",
+    "description": "21,727 downloads on ModelScope",
     "provider": "modelscope",
     "tags": [
-      "license:mit",
-      "library:gguf",
+      "license:Apache License 2.0",
       "library:pytorch",
-      "task:image-text-to-text",
-      "custom_tag:deepseek",
-      "custom_tag:deepseek_v41",
-      "custom_tag:unsloth"
+      "library:transformer",
+      "library:gguf",
+      "task:translation",
+      "custom_tag:gguf"
     ]
   },
   {
     "name": "unsloth/Qwen3.6-35B-A3B-GGUF",
     "repo_id": "unsloth/Qwen3.6-35B-A3B-GGUF",
     "filename": "Qwen3.6-35B-A3B-UD-Q4_K_M.gguf",
-    "description": "482,611 downloads on ModelScope",
+    "description": "487,466 downloads on ModelScope",
     "provider": "modelscope",
     "tags": [
       "license:apache-2.0",
@@ -910,25 +944,67 @@
     ]
   },
   {
-    "name": "Qwen/Qwen3-8B-GGUF",
-    "repo_id": "Qwen/Qwen3-8B-GGUF",
-    "filename": "Qwen3-8B-Q4_K_M.gguf",
-    "description": "418,709 downloads on ModelScope",
+    "name": "PaddlePaddle/PaddleOCR-VL-1.8-GGUF",
+    "repo_id": "PaddlePaddle/PaddleOCR-VL-1.8-GGUF",
+    "filename": "PaddleOCR-VL-1.8-GGUF.gguf",
+    "description": "213 downloads on ModelScope",
+    "provider": "modelscope",
+    "tags": [
+      "license:apache-2.0",
+      "library:pytorch",
+      "library:transformer",
+      "library:gguf",
+      "task:image-text-to-text",
+      "custom_tag:gguf",
+      "custom_tag:ERNIE4.5",
+      "custom_tag:PaddleOCR",
+      "custom_tag:PaddlePaddle",
+      "custom_tag:image-to-text",
+      "custom_tag:ocr",
+      "custom_tag:document-parse",
+      "custom_tag:layout",
+      "custom_tag:table",
+      "custom_tag:formula",
+      "custom_tag:chart",
+      "custom_tag:seal",
+      "custom_tag:spotting"
+    ]
+  },
+  {
+    "name": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+    "repo_id": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+    "filename": "qwen2.5-7b-instruct-q2_k.gguf",
+    "description": "372,029 downloads on ModelScope",
+    "provider": "modelscope",
+    "tags": [
+      "license:apache-2.0",
+      "library:gguf",
+      "task:text-generation",
+      "custom_tag:chat",
+      "custom_tag:gguf",
+      "deploy:swingdeploy"
+    ]
+  },
+  {
+    "name": "unsloth/Qwen3.5-4B-GGUF",
+    "repo_id": "unsloth/Qwen3.5-4B-GGUF",
+    "filename": "Qwen3.5-4B-Q4_K_M.gguf",
+    "description": "125,903 downloads on ModelScope",
     "provider": "modelscope",
     "tags": [
       "license:apache-2.0",
       "library:gguf",
       "library:pytorch",
-      "task:text-generation",
-      "custom_tag:gguf",
-      "deploy:swingdeploy"
+      "task:image-text-to-text",
+      "custom_tag:unsloth",
+      "custom_tag:gguf"
     ]
   },
   {
     "name": "Qwen/Qwen3-VL-8B-Instruct-GGUF",
     "repo_id": "Qwen/Qwen3-VL-8B-Instruct-GGUF",
     "filename": "Qwen3VL-8B-Instruct-Q4_K_M.gguf",
-    "description": "91,859 downloads on ModelScope",
+    "description": "96,205 downloads on ModelScope",
     "provider": "modelscope",
     "tags": [
       "license:apache-2.0",
@@ -938,23 +1014,29 @@
     ]
   },
   {
-    "name": "Qwen/Qwen3-VL-4B-Instruct-GGUF",
-    "repo_id": "Qwen/Qwen3-VL-4B-Instruct-GGUF",
-    "filename": "Qwen3VL-4B-Instruct-Q4_K_M.gguf",
-    "description": "43,102 downloads on ModelScope",
+    "name": "Qwen/Qwen2.5-Coder-7B-Instruct-GGUF",
+    "repo_id": "Qwen/Qwen2.5-Coder-7B-Instruct-GGUF",
+    "filename": "qwen2.5-coder-7b-instruct-q4_k_m.gguf",
+    "description": "73,469 downloads on ModelScope",
     "provider": "modelscope",
     "tags": [
       "license:apache-2.0",
       "library:gguf",
-      "task:image-text-to-text",
-      "custom_tag:gguf"
+      "task:text-generation",
+      "custom_tag:code",
+      "custom_tag:codeqwen",
+      "custom_tag:chat",
+      "custom_tag:qwen",
+      "custom_tag:qwen-coder",
+      "custom_tag:gguf",
+      "deploy:swingdeploy"
     ]
   },
   {
     "name": "unsloth/Qwen2.5-VL-7B-Instruct-GGUF",
     "repo_id": "unsloth/Qwen2.5-VL-7B-Instruct-GGUF",
     "filename": "Qwen2.5-VL-7B-Instruct-Q4_K_M.gguf",
-    "description": "81,519 downloads on ModelScope",
+    "description": "82,777 downloads on ModelScope",
     "provider": "modelscope",
     "tags": [
       "license:apache-2.0",
@@ -970,20 +1052,30 @@
     ]
   },
   {
-    "name": "Qwen/Qwen2.5-Coder-7B-Instruct-GGUF",
-    "repo_id": "Qwen/Qwen2.5-Coder-7B-Instruct-GGUF",
-    "filename": "qwen2.5-coder-7b-instruct-q4_k_m.gguf",
-    "description": "70,587 downloads on ModelScope",
+    "name": "Qwen/Qwen3-VL-4B-Instruct-GGUF",
+    "repo_id": "Qwen/Qwen3-VL-4B-Instruct-GGUF",
+    "filename": "Qwen3VL-4B-Instruct-Q4_K_M.gguf",
+    "description": "45,875 downloads on ModelScope",
     "provider": "modelscope",
     "tags": [
       "license:apache-2.0",
       "library:gguf",
+      "task:image-text-to-text",
+      "custom_tag:gguf"
+    ]
+  },
+  {
+    "name": "Qwen/Qwen2.5-3B-Instruct-GGUF",
+    "repo_id": "Qwen/Qwen2.5-3B-Instruct-GGUF",
+    "filename": "qwen2.5-3b-instruct-q4_k_m.gguf",
+    "description": "372,949 downloads on ModelScope",
+    "provider": "modelscope",
+    "tags": [
+      "license:other",
+      "library:gguf",
+      "library:pytorch",
       "task:text-generation",
-      "custom_tag:code",
-      "custom_tag:codeqwen",
       "custom_tag:chat",
-      "custom_tag:qwen",
-      "custom_tag:qwen-coder",
       "custom_tag:gguf",
       "deploy:swingdeploy"
     ]
@@ -992,7 +1084,7 @@
     "name": "mate1510/Qwen3-VL-32B-Instruct-MiniMax-H3-GGUF",
     "repo_id": "mate1510/Qwen3-VL-32B-Instruct-MiniMax-H3-GGUF",
     "filename": "Qwen3-VL-32B-Instruct-MiniMax-H3-L0-49-Q4_K_M.gguf",
-    "description": "176 downloads on ModelScope",
+    "description": "216 downloads on ModelScope",
     "provider": "modelscope",
     "tags": [
       "license:apache-2.0",
@@ -1000,87 +1092,13 @@
     ]
   },
   {
-    "name": "Qwen/Qwen2.5-3B-Instruct-GGUF",
-    "repo_id": "Qwen/Qwen2.5-3B-Instruct-GGUF",
-    "filename": "qwen2.5-3b-instruct-q4_k_m.gguf",
-    "description": "368,070 downloads on ModelScope",
-    "provider": "modelscope",
-    "tags": [
-      "license:other",
-      "library:gguf",
-      "library:pytorch",
-      "task:text-generation",
-      "custom_tag:chat",
-      "custom_tag:gguf",
-      "deploy:swingdeploy"
-    ]
-  },
-  {
-    "name": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
-    "repo_id": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
-    "filename": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
-    "description": "42,141 downloads on ModelScope",
+    "name": "Qwen/Qwen2.5-Coder-14B-Instruct-GGUF",
+    "repo_id": "Qwen/Qwen2.5-Coder-14B-Instruct-GGUF",
+    "filename": "qwen2.5-coder-14b-instruct-q4_k_m.gguf",
+    "description": "66,114 downloads on ModelScope",
     "provider": "modelscope",
     "tags": [
       "license:apache-2.0",
-      "library:transformer",
-      "library:gguf",
-      "library:pytorch",
-      "custom_tag:qwen",
-      "custom_tag:qwen3",
-      "custom_tag:unsloth",
-      "custom_tag:gguf"
-    ]
-  },
-  {
-    "name": "voconly/Qwen3-4B-Instruct-2507-Q4_K_M-GGUF",
-    "repo_id": "voconly/Qwen3-4B-Instruct-2507-Q4_K_M-GGUF",
-    "filename": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
-    "description": "2,116 downloads on ModelScope",
-    "provider": "modelscope",
-    "tags": [
-      "library:gguf",
-      "custom_tag:gguf"
-    ]
-  },
-  {
-    "name": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
-    "repo_id": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
-    "filename": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
-    "description": "140,127 downloads on ModelScope",
-    "provider": "modelscope",
-    "tags": [
-      "license:apache-2.0",
-      "library:gguf",
-      "task:text-generation",
-      "custom_tag:chat",
-      "custom_tag:gguf",
-      "deploy:swingdeploy"
-    ]
-  },
-  {
-    "name": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
-    "repo_id": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
-    "filename": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
-    "description": "178,877 downloads on ModelScope",
-    "provider": "modelscope",
-    "tags": [
-      "license:apache-2.0",
-      "library:gguf",
-      "task:text-generation",
-      "custom_tag:chat",
-      "custom_tag:gguf",
-      "deploy:swingdeploy"
-    ]
-  },
-  {
-    "name": "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF",
-    "repo_id": "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF",
-    "filename": "qwen2.5-coder-3b-instruct-q4_k_m.gguf",
-    "description": "14,513 downloads on ModelScope",
-    "provider": "modelscope",
-    "tags": [
-      "license:other",
       "library:gguf",
       "library:pytorch",
       "task:text-generation",
@@ -1094,10 +1112,83 @@
     ]
   },
   {
+    "name": "ewinregirgojr/Qwen3.8-14B-Instruct-Turbo-GGUF",
+    "repo_id": "ewinregirgojr/Qwen3.8-14B-Instruct-Turbo-GGUF",
+    "filename": "Qwen3.8-14B-Instruct-Turbo-Q4_K_M.gguf",
+    "description": "3,723 downloads on ModelScope",
+    "provider": "modelscope",
+    "tags": [
+      "license:apache-2.0",
+      "library:gguf",
+      "library:pytorch",
+      "task:text-generation",
+      "custom_tag:gguf",
+      "custom_tag:llama.cpp",
+      "custom_tag:qwen",
+      "custom_tag:qwen3",
+      "custom_tag:14b",
+      "custom_tag:deltanet",
+      "custom_tag:linear-attention",
+      "custom_tag:hybrid-attention",
+      "custom_tag:distillation",
+      "custom_tag:pruned",
+      "custom_tag:reasoning",
+      "custom_tag:tool-calling",
+      "custom_tag:agent",
+      "custom_tag:coding",
+      "deploy:swingdeploy"
+    ]
+  },
+  {
+    "name": "unsloth/Qwen3-Coder-30B-A3B-Instruct-GGUF",
+    "repo_id": "unsloth/Qwen3-Coder-30B-A3B-Instruct-GGUF",
+    "filename": "Qwen3-Coder-30B-A3B-Instruct-Q4_K_M.gguf",
+    "description": "135,671 downloads on ModelScope",
+    "provider": "modelscope",
+    "tags": [
+      "license:apache-2.0",
+      "library:transformer",
+      "library:gguf",
+      "library:pytorch",
+      "task:text-generation",
+      "custom_tag:unsloth",
+      "custom_tag:qwen3",
+      "custom_tag:qwen",
+      "custom_tag:gguf",
+      "deploy:swingdeploy"
+    ]
+  },
+  {
+    "name": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+    "repo_id": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+    "filename": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "description": "185,224 downloads on ModelScope",
+    "provider": "modelscope",
+    "tags": [
+      "license:apache-2.0",
+      "library:gguf",
+      "task:text-generation",
+      "custom_tag:chat",
+      "custom_tag:gguf",
+      "deploy:swingdeploy"
+    ]
+  },
+  {
+    "name": "voconly/Qwen3-4B-Instruct-2507-Q4_K_M-GGUF",
+    "repo_id": "voconly/Qwen3-4B-Instruct-2507-Q4_K_M-GGUF",
+    "filename": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+    "description": "2,229 downloads on ModelScope",
+    "provider": "modelscope",
+    "tags": [
+      "library:gguf",
+      "custom_tag:gguf"
+    ]
+  },
+  {
     "name": "ngxson/Qwen2.5-7B-Instruct-1M-Q4_K_M-GGUF",
     "repo_id": "ngxson/Qwen2.5-7B-Instruct-1M-Q4_K_M-GGUF",
     "filename": "qwen2.5-7b-instruct-1m-q4_k_m.gguf",
-    "description": "5,895 downloads on ModelScope",
+    "description": "5,969 downloads on ModelScope",
     "provider": "modelscope",
     "tags": [
       "license:apache-2.0",
@@ -1112,30 +1203,43 @@
     ]
   },
   {
-    "name": "Qwen/Qwen2.5-Coder-14B-Instruct-GGUF",
-    "repo_id": "Qwen/Qwen2.5-Coder-14B-Instruct-GGUF",
-    "filename": "qwen2.5-coder-14b-instruct-q4_k_m.gguf",
-    "description": "64,534 downloads on ModelScope",
+    "name": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+    "repo_id": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+    "filename": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+    "description": "44,972 downloads on ModelScope",
     "provider": "modelscope",
     "tags": [
       "license:apache-2.0",
+      "library:transformer",
       "library:gguf",
       "library:pytorch",
-      "task:text-generation",
-      "custom_tag:code",
-      "custom_tag:codeqwen",
-      "custom_tag:chat",
       "custom_tag:qwen",
-      "custom_tag:qwen-coder",
-      "custom_tag:gguf",
-      "deploy:swingdeploy"
+      "custom_tag:qwen3",
+      "custom_tag:unsloth",
+      "custom_tag:gguf"
     ]
   },
   {
     "name": "Qwen/Qwen1.5-1.8B-Chat-GGUF",
     "repo_id": "Qwen/Qwen1.5-1.8B-Chat-GGUF",
     "filename": "qwen1_5-1_8b-chat-q4_k_m.gguf",
-    "description": "11,978 downloads on ModelScope",
+    "description": "13,016 downloads on ModelScope",
+    "provider": "modelscope",
+    "tags": [
+      "license:other",
+      "library:gguf",
+      "library:pytorch",
+      "task:text-generation",
+      "custom_tag:chat",
+      "custom_tag:gguf",
+      "deploy:swingdeploy"
+    ]
+  },
+  {
+    "name": "Qwen/Qwen1.5-0.5B-Chat-GGUF",
+    "repo_id": "Qwen/Qwen1.5-0.5B-Chat-GGUF",
+    "filename": "qwen1_5-0_5b-chat-q4_k_m.gguf",
+    "description": "20,891 downloads on ModelScope",
     "provider": "modelscope",
     "tags": [
       "license:other",
@@ -1151,7 +1255,7 @@
     "name": "LLM-Research/glm-4-9b-chat-GGUF",
     "repo_id": "LLM-Research/glm-4-9b-chat-GGUF",
     "filename": "glm-4-9b-chat.BF16.gguf",
-    "description": "19,025 downloads on ModelScope",
+    "description": "19,058 downloads on ModelScope",
     "provider": "modelscope",
     "tags": [
       "license:other",
@@ -1177,69 +1281,21 @@
     ]
   },
   {
-    "name": "Qwen/Qwen1.5-0.5B-Chat-GGUF",
-    "repo_id": "Qwen/Qwen1.5-0.5B-Chat-GGUF",
-    "filename": "qwen1_5-0_5b-chat-q4_k_m.gguf",
-    "description": "19,697 downloads on ModelScope",
+    "name": "choor3/Xunzi-Qwen1.5-7B_chat-GGUF",
+    "repo_id": "choor3/Xunzi-Qwen1.5-7B_chat-GGUF",
+    "filename": "Xunzi-Qwen1.5-7B_chat-Q4_K_M.gguf",
+    "description": "38 downloads on ModelScope",
     "provider": "modelscope",
     "tags": [
-      "license:other",
-      "library:gguf",
-      "library:pytorch",
-      "task:text-generation",
-      "custom_tag:chat",
-      "custom_tag:gguf",
-      "deploy:swingdeploy"
-    ]
-  },
-  {
-    "name": "second-state/Deepseek-LLM-7B-Chat-GGUF",
-    "repo_id": "second-state/Deepseek-LLM-7B-Chat-GGUF",
-    "filename": "deepseek-llm-7b-chat-Q4_K_M.gguf",
-    "description": "3,232 downloads on ModelScope",
-    "provider": "modelscope",
-    "tags": [
-      "license:other",
-      "model_type:deepseek",
-      "library:gguf",
-      "library:pytorch",
-      "task:text-generation",
-      "custom_tag:gguf",
-      "deploy:swingdeploy"
-    ]
-  },
-  {
-    "name": "LessThanThreeAI/Qwen3.8-27B-Humanlike-Chat-GGUF",
-    "repo_id": "LessThanThreeAI/Qwen3.8-27B-Humanlike-Chat-GGUF",
-    "filename": "Qwen3.8-27B-Humanlike-Chat-Q4_K_M.gguf",
-    "description": "6,506 downloads on ModelScope",
-    "provider": "modelscope",
-    "tags": [
-      "license:apache-2.0",
-      "library:gguf",
-      "library:pytorch",
-      "task:text-generation",
-      "custom_tag:gguf",
-      "custom_tag:llama.cpp",
-      "custom_tag:qwen3.8",
-      "custom_tag:conversational",
-      "custom_tag:roleplay",
-      "custom_tag:creative-writing",
-      "custom_tag:character",
-      "custom_tag:humanlike",
-      "custom_tag:uncensored",
-      "custom_tag:sillytavern",
-      "custom_tag:tool-calling",
-      "custom_tag:function-calling",
-      "custom_tag:on-policy-distillation",
-      "deploy:swingdeploy"
+      "model_type:qwen2",
+      "library:gguf"
     ]
   },
   {
     "name": "ZhipuAI/glm-edge-1.5b-chat-gguf",
     "repo_id": "ZhipuAI/glm-edge-1.5b-chat-gguf",
     "filename": "ggml-model-Q4_K_M.gguf",
-    "description": "2,793 downloads on ModelScope",
+    "description": "3,779 downloads on ModelScope",
     "provider": "modelscope",
     "tags": [
       "license:other",
@@ -1252,42 +1308,10 @@
     ]
   },
   {
-    "name": "Qwen/Qwen1.5-14B-Chat-GGUF",
-    "repo_id": "Qwen/Qwen1.5-14B-Chat-GGUF",
-    "filename": "qwen1_5-14b-chat-q4_k_m.gguf",
-    "description": "9,130 downloads on ModelScope",
-    "provider": "modelscope",
-    "tags": [
-      "license:other",
-      "library:gguf",
-      "library:pytorch",
-      "task:text-generation",
-      "custom_tag:chat",
-      "custom_tag:gguf",
-      "deploy:swingdeploy"
-    ]
-  },
-  {
-    "name": "Qwen/Qwen1.5-72B-Chat-GGUF",
-    "repo_id": "Qwen/Qwen1.5-72B-Chat-GGUF",
-    "filename": "qwen1_5-72b-chat-q2_k.gguf",
-    "description": "6,590 downloads on ModelScope",
-    "provider": "modelscope",
-    "tags": [
-      "license:other",
-      "library:gguf",
-      "library:pytorch",
-      "task:text-generation",
-      "custom_tag:chat",
-      "custom_tag:gguf",
-      "deploy:swingdeploy"
-    ]
-  },
-  {
-    "name": "Qwen/Qwen1.5-7B-Chat-GGUF",
-    "repo_id": "Qwen/Qwen1.5-7B-Chat-GGUF",
-    "filename": "qwen1_5-7b-chat-q4_k_m.gguf",
-    "description": "11,715 downloads on ModelScope",
+    "name": "Qwen/Qwen1.5-4B-Chat-GGUF",
+    "repo_id": "Qwen/Qwen1.5-4B-Chat-GGUF",
+    "filename": "qwen1_5-4b-chat-q4_k_m.gguf",
+    "description": "8,817 downloads on ModelScope",
     "provider": "modelscope",
     "tags": [
       "license:other",
@@ -1303,7 +1327,7 @@
     "name": "ZhipuAI/glm-edge-4b-chat-gguf",
     "repo_id": "ZhipuAI/glm-edge-4b-chat-gguf",
     "filename": "ggml-model-Q4_K_M.gguf",
-    "description": "2,322 downloads on ModelScope",
+    "description": "3,302 downloads on ModelScope",
     "provider": "modelscope",
     "tags": [
       "license:other",
@@ -1316,10 +1340,58 @@
     ]
   },
   {
+    "name": "Qwen/Qwen1.5-72B-Chat-GGUF",
+    "repo_id": "Qwen/Qwen1.5-72B-Chat-GGUF",
+    "filename": "qwen1_5-72b-chat-q2_k.gguf",
+    "description": "7,565 downloads on ModelScope",
+    "provider": "modelscope",
+    "tags": [
+      "license:other",
+      "library:gguf",
+      "library:pytorch",
+      "task:text-generation",
+      "custom_tag:chat",
+      "custom_tag:gguf",
+      "deploy:swingdeploy"
+    ]
+  },
+  {
+    "name": "Qwen/Qwen1.5-7B-Chat-GGUF",
+    "repo_id": "Qwen/Qwen1.5-7B-Chat-GGUF",
+    "filename": "qwen1_5-7b-chat-q4_k_m.gguf",
+    "description": "12,703 downloads on ModelScope",
+    "provider": "modelscope",
+    "tags": [
+      "license:other",
+      "library:gguf",
+      "library:pytorch",
+      "task:text-generation",
+      "custom_tag:chat",
+      "custom_tag:gguf",
+      "deploy:swingdeploy"
+    ]
+  },
+  {
+    "name": "Qwen/Qwen1.5-14B-Chat-GGUF",
+    "repo_id": "Qwen/Qwen1.5-14B-Chat-GGUF",
+    "filename": "qwen1_5-14b-chat-q4_k_m.gguf",
+    "description": "10,160 downloads on ModelScope",
+    "provider": "modelscope",
+    "tags": [
+      "license:other",
+      "library:gguf",
+      "library:pytorch",
+      "task:text-generation",
+      "custom_tag:chat",
+      "custom_tag:gguf",
+      "deploy:swingdeploy"
+    ]
+  },
+  {
     "name": "Xorbits/Qwen-7B-Chat-GGUF",
     "repo_id": "Xorbits/Qwen-7B-Chat-GGUF",
     "filename": "Qwen-7B-Chat.Q4_K_M.gguf",
-    "description": "1,456 downloads on ModelScope",
+    "description": "1,460 downloads on ModelScope",
     "provider": "modelscope",
     "tags": [
       "license:Apache License 2.0",
@@ -1331,10 +1403,39 @@
     ]
   },
   {
-    "name": "Qwen/Qwen1.5-4B-Chat-GGUF",
-    "repo_id": "Qwen/Qwen1.5-4B-Chat-GGUF",
-    "filename": "qwen1_5-4b-chat-q4_k_m.gguf",
-    "description": "7,823 downloads on ModelScope",
+    "name": "LLM-Research/glm-4-9b-chat-1m-GGUF",
+    "repo_id": "LLM-Research/glm-4-9b-chat-1m-GGUF",
+    "filename": "glm-4-9b-chat-1m.BF16.gguf",
+    "description": "6,063 downloads on ModelScope",
+    "provider": "modelscope",
+    "tags": [
+      "license:other",
+      "library:gguf",
+      "library:pytorch",
+      "task:text-generation",
+      "custom_tag:glm",
+      "custom_tag:chatglm",
+      "custom_tag:thudm",
+      "custom_tag:quantized",
+      "custom_tag:GGUF",
+      "custom_tag:quantization",
+      "custom_tag:static",
+      "custom_tag:16bit",
+      "custom_tag:8bit",
+      "custom_tag:6bit",
+      "custom_tag:5bit",
+      "custom_tag:4bit",
+      "custom_tag:3bit",
+      "custom_tag:2bit",
+      "custom_tag:gguf",
+      "deploy:swingdeploy"
+    ]
+  },
+  {
+    "name": "Qwen/CodeQwen1.5-7B-Chat-GGUF",
+    "repo_id": "Qwen/CodeQwen1.5-7B-Chat-GGUF",
+    "filename": "codeqwen-1_5-7b-chat-q4_k_m.gguf",
+    "description": "7,326 downloads on ModelScope",
     "provider": "modelscope",
     "tags": [
       "license:other",
@@ -1347,33 +1448,17 @@
     ]
   },
   {
-    "name": "Qwen/Qwen1.5-110B-Chat-GGUF",
-    "repo_id": "Qwen/Qwen1.5-110B-Chat-GGUF",
-    "filename": "qwen1_5-110b-chat-q2_k.gguf",
-    "description": "4,036 downloads on ModelScope",
+    "name": "Shanghai_AI_Laboratory/internlm2_5-7b-chat-gguf",
+    "repo_id": "Shanghai_AI_Laboratory/internlm2_5-7b-chat-gguf",
+    "filename": "internlm2_5-7b-chat-q4_k_m.gguf",
+    "description": "3,155 downloads on ModelScope",
     "provider": "modelscope",
     "tags": [
-      "license:other",
+      "license:apache-2.0",
       "library:gguf",
       "library:pytorch",
       "task:text-generation",
       "custom_tag:chat",
-      "custom_tag:gguf",
-      "deploy:swingdeploy"
-    ]
-  },
-  {
-    "name": "second-state/DeepSeek-V2-Lite-Chat-GGUF",
-    "repo_id": "second-state/DeepSeek-V2-Lite-Chat-GGUF",
-    "filename": "DeepSeek-V2-Lite-Chat-Q4_K_M.gguf",
-    "description": "5,412 downloads on ModelScope",
-    "provider": "modelscope",
-    "tags": [
-      "license:other",
-      "model_type:deepseek",
-      "library:gguf",
-      "library:pytorch",
-      "task:text-generation",
       "custom_tag:gguf",
       "deploy:swingdeploy"
     ]
